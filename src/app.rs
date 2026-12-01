@@ -108,8 +108,7 @@ impl App {
         // files. Then the walks wait until this thread reads the channel.
         let owners = venv_path
             .as_deref()
-            .map(|venv| venv::installed_owners(&self.fs, venv))
-            .unwrap_or_default();
+            .map_or_default(|venv| venv::installed_owners(&self.fs, venv));
         for file in files {
             let owner = owners.get(&file.path);
             for import in &file.imports {
