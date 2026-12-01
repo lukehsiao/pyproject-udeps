@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.4.1
+
+### Patch Changes
+
+- [`e2424fe`](https://github.com/lukehsiao/pyproject-udeps/commit/e2424fea76087523e6b9f57aacd93528ff46061a) - **fix**: upgrade `ruff_python_ast` and `ruff_python_parser` to 0.0.23, raising the minimum supported Rust version to 1.98.
+  
+  Import extraction is unchanged.
+
+<pre>
+$ git-stats v0.4.0..v0.4.1
+Author           Commits  Changed Files  Insertions  Deletions  Net Δ
+dependabot[bot]        3             11        +138        -71    +67
+Luke Hsiao             2             10        +282       -196    +86
+Total                  5             21        +420       -267   +153
+</pre>
+
 ## 0.4.0
 
 ### Minor Changes
